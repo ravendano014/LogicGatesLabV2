@@ -1,0 +1,5 @@
+{
+  "name": " Logic Gates Lab AI V2",
+  "description": "An interactive digital logic simulator for building and testing circuits with gates, flip-flops, and ICs.",
+  "requestFramePermissions": []
+}
